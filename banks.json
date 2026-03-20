@@ -1,764 +1,482 @@
 [
   {
     "name": "一卡通票證股份有限公司",
-    "financial_card_codes": [
-      "391"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "391",
+    "usd_settlement_code": ""
   },
   {
     "name": "三信商業銀行",
-    "financial_card_codes": [
-      "147"
-    ],
-    "usd_settlement_codes": [
-      "COBKTWTP"
-    ]
+    "financial_card_code": "147",
+    "usd_settlement_code": "COBKTWTP"
   },
   {
     "name": "上海商業儲蓄銀行",
-    "financial_card_codes": [
-      "011"
-    ],
-    "usd_settlement_codes": [
-      "SCSBTWTP"
-    ]
+    "financial_card_code": "011",
+    "usd_settlement_code": "SCSBTWTP"
   },
   {
     "name": "中國信託商業銀行",
-    "financial_card_codes": [
-      "822"
-    ],
-    "usd_settlement_codes": [
-      "CTCBTWTP"
-    ]
+    "financial_card_code": "822",
+    "usd_settlement_code": "CTCBTWTP"
   },
   {
     "name": "中國輸出入銀行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "EROCTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "EROCTWTP"
   },
   {
     "name": "中央銀行外匯局",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "CBCTTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "CBCTTWTP"
   },
   {
     "name": "中華民國信用合作社聯合社南區聯合資訊處理中心",
-    "financial_card_codes": [
-      "997"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "997",
+    "usd_settlement_code": ""
   },
   {
     "name": "中華票券金融股份有限公司",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "CBFCTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "CBFCTWTP"
   },
   {
     "name": "中華郵政股份有限公司",
-    "financial_card_codes": [
-      "700"
-    ],
-    "usd_settlement_codes": [
-      "CHPYTWTP"
-    ]
+    "financial_card_code": "700",
+    "usd_settlement_code": "CHPYTWTP"
   },
   {
     "name": "京城商業銀行",
-    "financial_card_codes": [
-      "054"
-    ],
-    "usd_settlement_codes": [
-      "TNBBTWTN"
-    ]
+    "financial_card_code": "054",
+    "usd_settlement_code": "TNBBTWTN"
   },
   {
     "name": "元大商業銀行",
-    "financial_card_codes": [
-      "806"
-    ],
-    "usd_settlement_codes": [
-      "APBKTWTH"
-    ]
+    "financial_card_code": "806",
+    "usd_settlement_code": "APBKTWTH"
   },
   {
     "name": "兆豐國際商業銀行",
-    "financial_card_codes": [
-      "017"
-    ],
-    "usd_settlement_codes": [
-      "ICBCTWTP"
-    ]
+    "financial_card_code": "017",
+    "usd_settlement_code": "ICBCTWTP"
   },
   {
     "name": "兆豐票券金融股份有限公司",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "MBFCTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "MBFCTWTP"
   },
   {
     "name": "全國農業金庫",
-    "financial_card_codes": [
-      "018"
-    ],
-    "usd_settlement_codes": [
-      "AGBTTWTP"
-    ]
+    "financial_card_code": "018",
+    "usd_settlement_code": "AGBTTWTP"
   },
   {
     "name": "全支付電子支付股份有限公司",
-    "financial_card_codes": [
-      "389"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "389",
+    "usd_settlement_code": ""
   },
   {
     "name": "全盈支付金融科技股份有限公司",
-    "financial_card_codes": [
-      "388"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "388",
+    "usd_settlement_code": ""
   },
   {
     "name": "凱基商業銀行",
-    "financial_card_codes": [
-      "809"
-    ],
-    "usd_settlement_codes": [
-      "CDIBTWTP"
-    ]
+    "financial_card_code": "809",
+    "usd_settlement_code": "CDIBTWTP"
   },
   {
     "name": "匯豐(台灣)商業銀行",
-    "financial_card_codes": [
-      "081"
-    ],
-    "usd_settlement_codes": [
-      "HSBCTWTP"
-    ]
+    "financial_card_code": "081",
+    "usd_settlement_code": "HSBCTWTP"
   },
   {
     "name": "印尼商印尼人民銀行台北分行",
-    "financial_card_codes": [
-      "329"
-    ],
-    "usd_settlement_codes": [
-      "BRINTWTP"
-    ]
+    "financial_card_code": "329",
+    "usd_settlement_code": "BRINTWTP"
   },
   {
     "name": "台中商業銀行",
-    "financial_card_codes": [
-      "053"
-    ],
-    "usd_settlement_codes": [
-      "TCBBTWTH"
-    ]
+    "financial_card_code": "053",
+    "usd_settlement_code": "TCBBTWTH"
   },
   {
     "name": "台中市第二信用合作社",
-    "financial_card_codes": [
-      "146"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "146",
+    "usd_settlement_code": ""
   },
   {
     "name": "台北富邦商業銀行",
-    "financial_card_codes": [
-      "012"
-    ],
-    "usd_settlement_codes": [
-      "TPBKTWTP"
-    ]
+    "financial_card_code": "012",
+    "usd_settlement_code": "TPBKTWTP"
   },
   {
     "name": "台新國際商業銀行",
-    "financial_card_codes": [
-      "812"
-    ],
-    "usd_settlement_codes": [
-      "TSIBTWTP"
-    ]
+    "financial_card_code": "812",
+    "usd_settlement_code": "TSIBTWTP"
   },
   {
     "name": "合作金庫商業銀行",
-    "financial_card_codes": [
-      "006"
-    ],
-    "usd_settlement_codes": [
-      "TACBTWTP"
-    ]
+    "financial_card_code": "006",
+    "usd_settlement_code": "TACBTWTP"
   },
   {
     "name": "國泰世華商業銀行",
-    "financial_card_codes": [
-      "013"
-    ],
-    "usd_settlement_codes": [
-      "UWCBTWTP"
-    ]
+    "financial_card_code": "013",
+    "usd_settlement_code": "UWCBTWTP"
   },
   {
     "name": "國際票券金融股份有限公司",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "IBFOTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "IBFOTWTP"
   },
   {
     "name": "基隆市第二信用合作社",
-    "financial_card_codes": [
-      "115"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "115",
+    "usd_settlement_code": ""
   },
   {
     "name": "基隆第一信用合作社",
-    "financial_card_codes": [
-      "114"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "114",
+    "usd_settlement_code": ""
   },
   {
     "name": "大陸商中國建設銀行臺北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "PCBCTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "PCBCTWTP"
   },
   {
     "name": "大陸商中國銀行臺北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "BKCHTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "BKCHTWTP"
   },
   {
     "name": "大陸商交通銀行臺北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "COMMTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "COMMTWTP"
   },
   {
     "name": "安泰商業銀行",
-    "financial_card_codes": [
-      "816"
-    ],
-    "usd_settlement_codes": [
-      "ENTITWTP"
-    ]
+    "financial_card_code": "816",
+    "usd_settlement_code": "ENTITWTP"
   },
   {
     "name": "將來商業銀行",
-    "financial_card_codes": [
-      "823"
-    ],
-    "usd_settlement_codes": [
-      "NEXCTWTP"
-    ]
+    "financial_card_code": "823",
+    "usd_settlement_code": "NEXCTWTP"
   },
   {
     "name": "彰化商業銀行",
-    "financial_card_codes": [
-      "009"
-    ],
-    "usd_settlement_codes": [
-      "CCBCTWTP"
-    ]
+    "financial_card_code": "009",
+    "usd_settlement_code": "CCBCTWTP"
   },
   {
     "name": "彰化第六信用合作社",
-    "financial_card_codes": [
-      "162"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "162",
+    "usd_settlement_code": ""
   },
   {
     "name": "德商德意志銀行台北分行",
-    "financial_card_codes": [
-      "072"
-    ],
-    "usd_settlement_codes": [
-      "DEUTTWTP"
-    ]
+    "financial_card_code": "072",
+    "usd_settlement_code": "DEUTTWTP"
   },
   {
     "name": "悠遊卡股份有限公司",
-    "financial_card_codes": [
-      "390"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "390",
+    "usd_settlement_code": ""
   },
   {
     "name": "愛金卡股份有限公司",
-    "financial_card_codes": [
-      "392"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "392",
+    "usd_settlement_code": ""
   },
   {
     "name": "新加坡商大華銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "UOVBTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "UOVBTWTP"
   },
   {
     "name": "新加坡商新加坡華僑銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "OCBCTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "OCBCTWTP"
   },
   {
     "name": "新加坡商星展銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "DBSSTWTX"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "DBSSTWTX"
   },
   {
     "name": "新竹第一信用合作社",
-    "financial_card_codes": [
-      "130"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "130",
+    "usd_settlement_code": ""
   },
   {
     "name": "新竹第三信用合作社",
-    "financial_card_codes": [
-      "132"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "132",
+    "usd_settlement_code": ""
   },
   {
     "name": "日商三井住友銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "SMBCTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "SMBCTWTP"
   },
   {
     "name": "日商三菱日聯銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "BOTKTWTX"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "BOTKTWTX"
   },
   {
     "name": "日商瑞穗銀行台北分行",
-    "financial_card_codes": [
-      "020"
-    ],
-    "usd_settlement_codes": [
-      "MHCBTWTP"
-    ]
+    "financial_card_code": "020",
+    "usd_settlement_code": "MHCBTWTP"
   },
   {
     "name": "星展(台灣)商業銀行",
-    "financial_card_codes": [
-      "810"
-    ],
-    "usd_settlement_codes": [
-      "DBSSTWTP"
-    ]
+    "financial_card_code": "810",
+    "usd_settlement_code": "DBSSTWTP"
   },
   {
     "name": "板信商業銀行",
-    "financial_card_codes": [
-      "118"
-    ],
-    "usd_settlement_codes": [
-      "BBBKTWTP"
-    ]
+    "financial_card_code": "118",
+    "usd_settlement_code": "BBBKTWTP"
   },
   {
     "name": "樂天國際商業銀行",
-    "financial_card_codes": [
-      "826"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "826",
+    "usd_settlement_code": ""
   },
   {
     "name": "橘子支行動支付股份有限公司",
-    "financial_card_codes": [
-      "395"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "395",
+    "usd_settlement_code": ""
   },
   {
     "name": "歐付寶電子支付股份有限公司",
-    "financial_card_codes": [
-      "397"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "397",
+    "usd_settlement_code": ""
   },
   {
     "name": "永豐商業銀行",
-    "financial_card_codes": [
-      "807"
-    ],
-    "usd_settlement_codes": [
-      "SINOTWTP"
-    ]
+    "financial_card_code": "807",
+    "usd_settlement_code": "SINOTWTP"
   },
   {
     "name": "法商東方匯理銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "CRLYTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "CRLYTWTP"
   },
   {
     "name": "法商法國外貿銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "NATXTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "NATXTWTP"
   },
   {
     "name": "法商法國興業銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "SOGETWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "SOGETWTP"
   },
   {
     "name": "法國巴黎銀行台北分行",
-    "financial_card_codes": [
-      "082"
-    ],
-    "usd_settlement_codes": [
-      "BNPATWTP"
-    ]
+    "financial_card_code": "082",
+    "usd_settlement_code": "BNPATWTP"
   },
   {
     "name": "泰國盤谷銀行台北分行",
-    "financial_card_codes": [
-      "023"
-    ],
-    "usd_settlement_codes": [
-      "BKKBTWTP"
-    ]
+    "financial_card_code": "023",
+    "usd_settlement_code": "BKKBTWTP"
   },
   {
     "name": "淡水第一信用合作社",
-    "financial_card_codes": [
-      "119"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "119",
+    "usd_settlement_code": ""
   },
   {
     "name": "渣打國際商業銀行",
-    "financial_card_codes": [
-      "052"
-    ],
-    "usd_settlement_codes": [
-      "SCBLTWTP"
-    ]
+    "financial_card_code": "052",
+    "usd_settlement_code": "SCBLTWTP"
   },
   {
     "name": "澳商澳盛銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "ANZBTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "ANZBTWTP"
   },
   {
     "name": "玉山商業銀行",
-    "financial_card_codes": [
-      "808"
-    ],
-    "usd_settlement_codes": [
-      "ESUNTWTP"
-    ]
+    "financial_card_code": "808",
+    "usd_settlement_code": "ESUNTWTP"
   },
   {
     "name": "王道商業銀行",
-    "financial_card_codes": [
-      "048"
-    ],
-    "usd_settlement_codes": [
-      "IBOTTWTP"
-    ]
+    "financial_card_code": "048",
+    "usd_settlement_code": "IBOTTWTP"
   },
   {
     "name": "瑞士商瑞士銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "UBSWTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "UBSWTWTP"
   },
   {
     "name": "瑞興商業銀行",
-    "financial_card_codes": [
-      "101"
-    ],
-    "usd_settlement_codes": [
-      "BOTPTWTP"
-    ]
+    "financial_card_code": "101",
+    "usd_settlement_code": "BOTPTWTP"
   },
   {
     "name": "第一商業銀行",
-    "financial_card_codes": [
-      "007"
-    ],
-    "usd_settlement_codes": [
-      "FCBKTWTP"
-    ]
+    "financial_card_code": "007",
+    "usd_settlement_code": "FCBKTWTP"
   },
   {
     "name": "簡單行動支付股份有限公司",
-    "financial_card_codes": [
-      "398"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "398",
+    "usd_settlement_code": ""
   },
   {
     "name": "美商摩根大通銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "CHASTWTX"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "CHASTWTX"
   },
   {
     "name": "美商美國紐約梅隆銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "IRVTTWTX"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "IRVTTWTX"
   },
   {
     "name": "美商美國銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "BOFATW2X"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "BOFATW2X"
   },
   {
     "name": "美商道富銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "SBOSTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "SBOSTWTP"
   },
   {
     "name": "美國銀行台北分行",
-    "financial_card_codes": [
-      "022"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "022",
+    "usd_settlement_code": ""
   },
   {
     "name": "聯邦商業銀行",
-    "financial_card_codes": [
-      "803"
-    ],
-    "usd_settlement_codes": [
-      "UBOTTWTP"
-    ]
+    "financial_card_code": "803",
+    "usd_settlement_code": "UBOTTWTP"
   },
   {
     "name": "臺灣中小企業銀行",
-    "financial_card_codes": [
-      "050"
-    ],
-    "usd_settlement_codes": [
-      "MBBTTWTP"
-    ]
+    "financial_card_code": "050",
+    "usd_settlement_code": "MBBTTWTP"
   },
   {
     "name": "臺灣土地銀行",
-    "financial_card_codes": [
-      "005"
-    ],
-    "usd_settlement_codes": [
-      "LBOTTWTP"
-    ]
+    "financial_card_code": "005",
+    "usd_settlement_code": "LBOTTWTP"
   },
   {
     "name": "臺灣新光商業銀行",
-    "financial_card_codes": [
-      "103"
-    ],
-    "usd_settlement_codes": [
-      "MKTBTWTP"
-    ]
+    "financial_card_code": "103",
+    "usd_settlement_code": "MKTBTWTP"
   },
   {
     "name": "臺灣銀行",
-    "financial_card_codes": [
-      "004"
-    ],
-    "usd_settlement_codes": [
-      "BKTWTWTP"
-    ]
+    "financial_card_code": "004",
+    "usd_settlement_code": "BKTWTWTP"
   },
   {
     "name": "花旗(台灣)商業銀行",
-    "financial_card_codes": [
-      "021"
-    ],
-    "usd_settlement_codes": [
-      "CITITWTX"
-    ]
+    "financial_card_code": "021",
+    "usd_settlement_code": "CITITWTX"
   },
   {
     "name": "花蓮第一信用合作社",
-    "financial_card_codes": [
-      "215"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "215",
+    "usd_settlement_code": ""
   },
   {
     "name": "花蓮第二信用合作社",
-    "financial_card_codes": [
-      "216"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "216",
+    "usd_settlement_code": ""
   },
   {
     "name": "英商渣打銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "SCBLTWTX"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "SCBLTWTX"
   },
   {
     "name": "荷商安智銀行台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "INGBTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "INGBTWTP"
   },
   {
     "name": "華南商業銀行",
-    "financial_card_codes": [
-      "008"
-    ],
-    "usd_settlement_codes": [
-      "HNBKTWTP"
-    ]
+    "financial_card_code": "008",
+    "usd_settlement_code": "HNBKTWTP"
   },
   {
     "name": "華泰商業銀行",
-    "financial_card_codes": [
-      "102"
-    ],
-    "usd_settlement_codes": [
-      "HTBKTWTP"
-    ]
+    "financial_card_code": "102",
+    "usd_settlement_code": "HTBKTWTP"
   },
   {
     "name": "菲律賓首都銀行台北分行",
-    "financial_card_codes": [
-      "025"
-    ],
-    "usd_settlement_codes": [
-      "MBTCTWTP"
-    ]
+    "financial_card_code": "025",
+    "usd_settlement_code": "MBTCTWTP"
   },
   {
     "name": "街口電子支付股份有限公司",
-    "financial_card_codes": [
-      "396"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "396",
+    "usd_settlement_code": ""
   },
   {
     "name": "西班牙商西班牙對外銀行臺北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "BBVATWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "BBVATWTP"
   },
   {
     "name": "財團法人農漁會南區資訊中心",
-    "financial_card_codes": [
-      "952"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "952",
+    "usd_settlement_code": ""
   },
   {
     "name": "農金資訊股份有限公司",
-    "financial_card_codes": [
-      "600"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "600",
+    "usd_settlement_code": ""
   },
   {
     "name": "連加電子支付股份有限公司",
-    "financial_card_codes": [
-      "387"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "387",
+    "usd_settlement_code": ""
   },
   {
     "name": "連線商業銀行",
-    "financial_card_codes": [
-      "824"
-    ],
-    "usd_settlement_codes": [
-      "LITNTWTP"
-    ]
+    "financial_card_code": "824",
+    "usd_settlement_code": "LITNTWTP"
   },
   {
     "name": "遠東國際商業銀行",
-    "financial_card_codes": [
-      "805"
-    ],
-    "usd_settlement_codes": [
-      "FEINTWTP"
-    ]
+    "financial_card_code": "805",
+    "usd_settlement_code": "FEINTWTP"
   },
   {
     "name": "陽信商業銀行",
-    "financial_card_codes": [
-      "108"
-    ],
-    "usd_settlement_codes": [
-      "SUNYTWTP"
-    ]
+    "financial_card_code": "108",
+    "usd_settlement_code": "SUNYTWTP"
   },
   {
     "name": "韓商韓亞銀行股份有限公司台北分行",
-    "financial_card_codes": [],
-    "usd_settlement_codes": [
-      "KOEXTWTP"
-    ]
+    "financial_card_code": "",
+    "usd_settlement_code": "KOEXTWTP"
   },
   {
     "name": "香港商東亞銀行台北分行",
-    "financial_card_codes": [
-      "075"
-    ],
-    "usd_settlement_codes": [
-      "BEASTWTP"
-    ]
+    "financial_card_code": "075",
+    "usd_settlement_code": "BEASTWTP"
   },
   {
     "name": "高雄市第三信用合作社",
-    "financial_card_codes": [
-      "204"
-    ],
-    "usd_settlement_codes": []
+    "financial_card_code": "204",
+    "usd_settlement_code": ""
   },
   {
     "name": "高雄銀行",
-    "financial_card_codes": [
-      "016"
-    ],
-    "usd_settlement_codes": [
-      "BKAOTWTK"
-    ]
+    "financial_card_code": "016",
+    "usd_settlement_code": "BKAOTWTK"
   }
 ]

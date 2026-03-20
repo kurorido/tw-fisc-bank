@@ -11,8 +11,8 @@ pip install -r requirements.txt
 python scripts/sync_fisc_members.py
 ```
 
-若與目前 `git HEAD` 上的 `taiwan.json`、`swifts.json` 內容相同，腳本不會覆寫任何檔案。
+若與目前 `git HEAD` 上的 `taiwan.json`、`swifts.json`、`banks.json` 內容皆相同，腳本不會覆寫任何檔案。`banks.json` 每筆為 `name`、`financial_card_code`、`usd_settlement_code`（字串；無資料為空字串）。
 
 ## GitHub Actions
 
-Workflow [.github/workflows/sync-fisc-members.yml](.github/workflows/sync-fisc-members.yml) 每日排程執行；僅在來源 JSON 有變更時才 commit 並 push。
+Workflow [.github/workflows/sync-fisc-members.yml](.github/workflows/sync-fisc-members.yml) 每日排程執行；若有任一 JSON 相對於上次提交有變更才會 commit 並 push。

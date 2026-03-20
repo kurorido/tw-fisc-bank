@@ -91,31 +91,38 @@ def unique_pairs(rows: list[tuple[str, str, str]], business: str) -> list[dict[s
     return out
 
 
+def join_codes(codes: set[str]) -> str:
+    """Single string per field; multiple codes (rare) joined with comma."""
+    if not codes:
+        return ""
+    return ",".join(sorted(codes))
+
+
 def merge_banks(
     taiwan: list[dict[str, str]], swifts: list[dict[str, str]]
-) -> list[dict[str, object]]:
+) -> list[dict[str, str]]:
     by_name: dict[str, dict[str, set[str]]] = {}
     for row in taiwan:
         name = row["name"]
         bucket = by_name.setdefault(
-            name, {"financial_card_codes": set(), "usd_settlement_codes": set()}
+            name, {"financial_card": set(), "usd_settlement": set()}
         )
-        bucket["financial_card_codes"].add(row["bank_code"])
+        bucket["financial_card"].add(row["bank_code"])
     for row in swifts:
         name = row["name"]
         bucket = by_name.setdefault(
-            name, {"financial_card_codes": set(), "usd_settlement_codes": set()}
+            name, {"financial_card": set(), "usd_settlement": set()}
         )
-        bucket["usd_settlement_codes"].add(row["bank_code"])
+        bucket["usd_settlement"].add(row["bank_code"])
 
-    merged: list[dict[str, object]] = []
+    merged: list[dict[str, str]] = []
     for name in sorted(by_name):
         b = by_name[name]
         merged.append(
             {
                 "name": name,
-                "financial_card_codes": sorted(b["financial_card_codes"]),
-                "usd_settlement_codes": sorted(b["usd_settlement_codes"]),
+                "financial_card_code": join_codes(b["financial_card"]),
+                "usd_settlement_code": join_codes(b["usd_settlement"]),
             }
         )
     return merged
@@ -165,12 +172,22 @@ def main() -> int:
 
     same_t = head_taiwan is not None and sha256_hex(head_taiwan) == sha256_hex(taiwan_body)
     same_s = head_swifts is not None and sha256_hex(head_swifts) == sha256_hex(swifts_body)
+    banks_body = format_json(merge_banks(taiwan, swifts))
+    head_banks = git_head_text(root, "banks.json")
+    same_b = head_banks is not None and sha256_hex(head_banks) == sha256_hex(banks_body)
 
-    if same_t and same_s:
-        print("taiwan.json 與 swifts.json 相對於 HEAD 無變更，略過寫入與提交。", file=sys.stderr)
+    if same_t and same_s and same_b:
+        print(
+            "taiwan.json、swifts.json、banks.json 相對於 HEAD 無變更，略過寫入與提交。",
+            file=sys.stderr,
+        )
         return 0
 
-    banks_body = format_json(merge_banks(taiwan, swifts))
+    if same_t and same_s:
+        (root / "banks.json").write_text(banks_body, encoding="utf-8")
+        print("已更新 banks.json（來源資料未變，僅合併結果或格式不同）。", file=sys.stderr)
+        return 0
+
     (root / "taiwan.json").write_text(taiwan_body, encoding="utf-8")
     (root / "swifts.json").write_text(swifts_body, encoding="utf-8")
     (root / "banks.json").write_text(banks_body, encoding="utf-8")
